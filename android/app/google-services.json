@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940944524364",
+    "project_id": "mysic-a0b8e",
+    "storage_bucket": "mysic-a0b8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940944524364:android:758221ceefdb88872f60e9",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtUKzlUhhzwsSMR8l3eLz-5s-aN4m9uc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
